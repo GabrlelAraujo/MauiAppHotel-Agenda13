@@ -90,9 +90,9 @@ Na tela de confirmação, os elementos XAML se vinculam automaticamente:
 
 ## 👨‍💻 Desenvolvedor
 
-**Seu Nome** — Técnico em Desenvolvimento de Sistemas  
+**Gabriel araujo** — Técnico em Desenvolvimento de Sistemas  
 ETEC — Centro Paula Souza — 2024
 
 ---
 
-*Agenda 13 — Imagens e Componentes Diversos de Interface Gráfica*
+
